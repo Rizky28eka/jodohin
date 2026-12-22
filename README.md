@@ -1,151 +1,84 @@
-# ❤️ DatingApp UI - Premium Flutter Kit
+<div align="right">
 
-A high-fidelity, modern, and clean Dating Application UI Kit built with Flutter. Designed for seamless user experience with smooth transitions and a premium aesthetic.
+**English** · [Bahasa Indonesia](README.id.md)
 
----
+</div>
 
-## 📖 1. Project Title & Description
+# Jodohin: dating app interface
 
-**Name**: DatingApp UI  
-**Description**: A comprehensive Flutter UI starter kit for dating applications, featuring premium design patterns, smooth animations, and a modular architecture.  
-**Goal**: To provide developers with a production-ready UI foundation for social and dating platforms, reducing development time while maintaining high design standards.
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](#tech-stack)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](#tech-stack)
 
----
+Jodohin is a dating app interface with four screens, a profile dashboard with stats, a Super Likes Me page, a matches grid and a messages list.
 
-## 🌐 2. Overview / Background
+**Product form:** a mobile app for Android and iOS. It is a UI kit with sample profiles, not a dating service.
 
-The modern dating app market requires not just functionality, but an emotional connection through design. This project was created to bridge the gap between complex backend logic and premium user interfaces. It offers a "plug-and-play" UI experience that can be easily integrated with any backend service.
+## Table of contents
 
-**The Problem**: Many developers struggle to create high-quality, responsive UIs that feel "native" and "premium."  
-**The Solution**: A curated collection of common dating app screens (Profile, Matches, Messages) built using Flutter's best practices.
+- [Background](#background)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Testing](#testing)
+- [Status](#status)
+- [Getting started](#getting-started)
+- [Author](#author)
 
----
+## Background
 
-## ✨ 3. Features (Fitur Utama)
+Dating apps rely on large photos, round avatars and progress rings. This project builds those as reusable widgets, such as opaque images, radial progress and profile cards, with a small style guide for colours and text.
 
-### 🔐 Authentication (Planned)
+## Features
 
-- [ ] **Login/Logout**: UI placeholders for secure user access.
-- [ ] **Role-based access**: Support for different user tiers (Free vs. Premium).
+**Screens**
+- Profile dashboard with radial progress and info cards.
+- Super Likes Me page.
+- Matches grid.
+- Messages list.
 
-### 📊 Dashboard & Discovery
+**Building blocks**
+- Reusable widgets such as rounded and opaque images, narrow app bar and two-line items.
+- Style guide for colours and text styles.
 
-- **Profile Dashboard**: Comprehensive view of user stats and personal info.
-- **Super Likes Me**: Dedicated space to view premium interests.
-- **Matches Discovery**: High-performance grid view for browsing connections.
+## Architecture
 
-### 💬 Messaging
+```mermaid
+flowchart LR
+    U["User"] --> S["Flutter screens"]
+    S --> W["Shared widgets and theme"]
+    S --> D["Sample data in Dart<br/>no back end"]
+```
 
-- **Real-time UI**: Intuitive chat interface with search and filter capabilities.
+## Tech stack
 
----
+| Layer | Technology |
+| --- | --- |
+| Language and framework | Flutter, Dart (SDK `>=2.18.6 <3.0.0`) |
 
-## 🛠️ 4. Tech Stack
+## Testing
 
-- **Frontend**: [Flutter](https://flutter.dev/) (Framework) & [Dart](https://dart.dev/) (Language)
-- **Design System**: Vanilla CSS-like styling using Flutter's `ThemeData` and custom `StyleGuide`.
-- **Typography**: [Raleway](https://fonts.google.com/specimen/Raleway) (Geometric Sans-serif).
-- **Icons**: Material Icons & Cupertino Icons.
+No project tests yet. The only test is the counter test that `flutter create` generates, and it does not match this app.
 
----
+## Status
 
-## 🏗️ 5. System Architecture
+A UI slicing project for practice and portfolio. Screens run on static sample data: there is no back end, real sign-in or payment, and the code is not production ready.
 
-This project follows a **Modular UI Architecture**:
-
-- **Common Layer**: Reusable widgets (Buttons, AppBars, etc.).
-- **Pages Layer**: Discrete screens for specific user flows.
-- **StyleGuide Layer**: Centralized tokens for colors and typography to ensure consistency.
-
----
-
-## 🚀 6. Installation Guide
+## Getting started
 
 ### Requirements
 
-- Flutter SDK `^2.18.6`
-- Dart SDK `^2.18.0`
-- Android Studio / VS Code
+- Flutter 3.3 (Dart SDK `>=2.18.6 <3.0.0`). Flutter 3.10 and newer ship Dart 3, so raise the SDK constraint in `pubspec.yaml` first to build with a current Flutter.
 
-### Step-by-step
-
-1.  **Clone Repo**:
-
-    ```bash
-    git clone https://github.com/rizky28eka/DatingApp_UI.git
-    ```
-
-2.  **Install Dependencies**:
-
-    ```bash
-    flutter pub get
-    ```
-
-3.  **Run Project**:
-
-    ```bash
-    flutter run
-    ```
-
----
-
-## 📱 7. Usage
-
-1.  **Launch App**: The app starts at the **Profile Page**.
-2.  **Browse Matches**: Navigate to the Matches tab to see potential connections.
-3.  **Check Messages**: Access the Messages screen to view active conversations.
-
----
-
-## 🔗 8. API Documentation
-
-> [!NOTE]
-> This is currently a **UI-only kit**. No external APIs are integrated. Data is served via static models for demonstration purposes.
-
----
-
-## 📂 9. Folder Structure
+### Run
 
 ```bash
-lib/
-├── common/          # Shared & Reusable UI components
-├── pages/           # Main screens (Profile, Matches, Messages, etc.)
-├── styleguide/      # Design tokens (Colors, Typography)
-└── main.dart        # Entry point
+git clone https://github.com/Rizky28eka/jodohin.git
+cd jodohin
+flutter pub get
+flutter run
 ```
 
----
+## Author
 
-## 🗺️ 10. Roadmap
-
-- [ ] **Dark Mode Support**: Dynamic theme switching.
-- [ ] **Backend Integration**: Firebase/REST API support.
-- [ ] **Onboarding Flow**: Beautiful welcome and login screens.
-- [ ] **Animation Polish**: Lottie & Rive integration for micro-interactions.
-
----
-
-## 🤝 11. Contributing
-
-1.  Fork the Project.
-2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`).
-3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`).
-4.  Push to the Branch (`git push origin feature/AmazingFeature`).
-5.  Open a Pull Request.
-
----
-
-## 📄 12. License
-
-Distributed under the **MIT License**. See `LICENSE` for more information.
-
----
-
-## 👤 13. Author / Credits
-
-**Rizky28eka**  
-- GitHub: [@rizky28eka](https://github.com/rizky28eka)  
-- Project Link: [DatingApp_UI](https://github.com/rizky28eka/DatingApp_UI)
-
----
-*Created with ❤️ for the Flutter Community.*
+**Rizky Eka Haryadi**  
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io)
